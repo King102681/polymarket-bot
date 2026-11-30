@@ -8780,3 +8780,6 @@
 {"strategy": "trend", "trend_id": "美国已削减近三分之一运往乌克兰的军事物资数量", "trend_title": "美国已削减近三分之一运往乌克兰的军事物资数量", "market_title": "", "reason": "LLM 判定不下注：該話題是關於美國減少運往烏克蘭的軍事援助數量，這與是否有外交會議的預測市場無直接關聯。市場設定的是關於未來外交會議的時間"}
 {"strategy": "trend", "trend_id": "日本央行行长植田和男当前金融环境仍保持宽松", "trend_title": "日本央行行长植田和男：当前金融环境仍保持宽松。", "market_title": "No change in Bank of Japan’s interest rates after the December 2026 meeting?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "claudeandifoundadwarfplanetcandidate", "trend_title": "Claude and I Found a Dwarf Planet Candidate", "market_title": "", "reason": "LLM 判定不下注：此熱門話題與 Anthropic 公司或其財務狀況無關，而是關於發現一顆矮行星的科學新聞。"}
+{"strategy": "trend", "trend_id": "英伟达年末重磅大会召开在即黄仁勋或缺席高管演讲聚焦智能体物理ai", "trend_title": "英伟达年末重磅大会召开在即：黄仁勋或缺席 高管演讲聚焦智能体、物理AI", "market_title": "", "reason": "信心 0.30 < 0.35：黃仁勳可能缺席是一個負面消息，但市場目前對此的預期（Yes 機率 0.20）似乎"}
+{"strategy": "trend", "trend_id": "ai股神投资信引爆硅谷马斯克狂妄自大浪费就太可惜了", "trend_title": "“AI股神”投资信引爆硅谷，马斯克：狂妄自大浪费就太可惜了", "market_title": "", "reason": "LLM 判定不下注：該熱門話題討論的是 \"AI股神\" 投資信，並引用了馬斯克的評論，但並未直接提及 Tesla 與 SpaceX 合併的任何"}
+{"strategy": "trend", "trend_id": "俄罗斯推出赴华科技游", "trend_title": "俄罗斯推出赴华科技游", "market_title": "", "reason": "LLM 判定不下注：这条热门话题是关于俄罗斯推出赴华科技游，与所有候选市场（均涉及俄乌外交会议）均无直接关联。"}
