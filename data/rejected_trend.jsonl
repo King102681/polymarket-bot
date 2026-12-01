@@ -8785,3 +8785,11 @@
 {"strategy": "trend", "trend_id": "俄罗斯推出赴华科技游", "trend_title": "俄罗斯推出赴华科技游", "market_title": "", "reason": "LLM 判定不下注：这条热门话题是关于俄罗斯推出赴华科技游，与所有候选市场（均涉及俄乌外交会议）均无直接关联。"}
 {"strategy": "trend", "trend_id": "openai反诉苹果窃取商业机密", "trend_title": "OpenAI反诉苹果窃取商业机密", "market_title": "", "reason": "LLM 判定不下注：該熱門話題是關於 OpenAI 反訴蘋果竊取商業機密，這與任何一個候選市場（包括 OpenAI 的 IPO 或懸賞獎項）"}
 {"strategy": "trend", "trend_id": "英伟达携伙伴在以色列建设逾20万颗gpu的ai设施", "trend_title": "英伟达携伙伴在以色列建设逾20万颗GPU的AI设施", "market_title": "", "reason": "LLM 判定不下注：该话题关于英伟达在以色列建设AI设施，与任何一个候选项（均涉及以哈停火协议或美国民主党选举）均无直接关联。"}
+{"strategy": "trend", "trend_id": "黄仁勋复仇英伟达据称考虑撤换董事", "trend_title": "黄仁勋“复仇”？英伟达据称考虑撤换董事", "market_title": "Another NVIDIA board member announced resignation or removal by December 15, 202", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "北约秘书长吕特美国军力态势评估的时机由美国决定", "trend_title": "北约秘书长吕特：美国军力态势评估的时机由美国决定。", "market_title": "", "reason": "LLM 判定不下注：此新聞僅為北約秘書長重申美國軍力態勢評估由美國自行決定，並未提供任何有關北約與俄羅斯軍事衝突可能發生的新資訊。市場機率0"}
+{"strategy": "trend", "trend_id": "习近平同金正恩举行会谈", "trend_title": "习近平同金正恩举行会谈", "market_title": "", "reason": "LLM 判定不下注：此話題為習近平與金正恩會談，與所有候選市場（主要關於美中關係、AI安全、或國際核協議）均無直接關聯。因此，無法從此話題判"}
+{"strategy": "trend", "trend_id": "israeliextremistssetfiretochurchesinwestbankdrawingoutrage", "trend_title": "Israeli extremists set fire to churches in West Bank, drawing outrage", "market_title": "Israel x Hamas ceasefire cancelled by December 31?", "reason": "進場價 0.999 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "whoisbassamalhassanthesyriangeneralarrestedinlebanon", "trend_title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?", "market_title": "", "reason": "LLM 判定不下注：此話題關於一名敘利亞將軍在黎巴嫩被捕，與以色列對敘利亞的軍事行動（市場0）沒有直接關聯，因此選擇無相關市場。沒有提供足夠"}
+{"strategy": "trend", "trend_id": "谷歌googo将在印度安得拉邦设立新的制造业物流和人工智能重点社区项目", "trend_title": "谷歌(GOOG.O)：将在印度安得拉邦设立新的制造业、物流和人工智能重点社区项目。", "market_title": "Will Google have the best AI model at the end of December 2026?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "默茨警告乌克兰勿将冲突扩至海上航线", "trend_title": "默茨警告乌克兰勿将冲突扩至海上航线", "market_title": "", "reason": "LLM 判定不下注：默茨的警告是关于乌克兰不要将冲突扩大到海上航线，这与“俄罗斯-乌克兰高级外交会议”的举行与否没有直接关联。话题本身没有提"}
+{"strategy": "trend", "trend_id": "据报胡塞袭击沙特境内也门部队致60死", "trend_title": "据报胡塞袭击沙特境内也门部队致60死", "market_title": "", "reason": "LLM 判定不下注：此話題與巴拿馬運河關閉無關。"}
