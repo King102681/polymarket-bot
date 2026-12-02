@@ -8793,3 +8793,6 @@
 {"strategy": "trend", "trend_id": "谷歌googo将在印度安得拉邦设立新的制造业物流和人工智能重点社区项目", "trend_title": "谷歌(GOOG.O)：将在印度安得拉邦设立新的制造业、物流和人工智能重点社区项目。", "market_title": "Will Google have the best AI model at the end of December 2026?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "默茨警告乌克兰勿将冲突扩至海上航线", "trend_title": "默茨警告乌克兰勿将冲突扩至海上航线", "market_title": "", "reason": "LLM 判定不下注：默茨的警告是关于乌克兰不要将冲突扩大到海上航线，这与“俄罗斯-乌克兰高级外交会议”的举行与否没有直接关联。话题本身没有提"}
 {"strategy": "trend", "trend_id": "据报胡塞袭击沙特境内也门部队致60死", "trend_title": "据报胡塞袭击沙特境内也门部队致60死", "market_title": "", "reason": "LLM 判定不下注：此話題與巴拿馬運河關閉無關。"}
+{"strategy": "trend", "trend_id": "九部门印发意见推动人工智能深度融入城市治理", "trend_title": "九部门印发意见推动人工智能深度融入城市治理", "market_title": "", "reason": "LLM 判定不下注：這則新聞是關於中國政府推動 AI 應用於城市治理，與候選市場關於特定 AI 模型（Anthropic、Google）或學"}
+{"strategy": "trend", "trend_id": "kimi前工程师唐飞虎因争议言论离职转投anthropic", "trend_title": "Kimi前工程师唐飞虎因争议言论离职 转投Anthropic", "market_title": "Will Anthropic (ANT) Q4 revenue be above $22B?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "俄方称击落852架乌克兰无人机", "trend_title": "俄方称击落852架乌克兰无人机", "market_title": "", "reason": "LLM 判定不下注：该话题仅是俄方单方面宣称击落乌克兰无人机，并未提供任何关于俄乌高级外交会议是否会举行的信息，与候选市场无关。"}
