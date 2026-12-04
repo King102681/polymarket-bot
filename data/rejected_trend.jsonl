@@ -8814,3 +8814,6 @@
 {"strategy": "trend", "trend_id": "fivekilledinexplosionatrussiannuclearcentreofficialssay", "trend_title": "Five killed in explosion at Russian nuclear centre, officials say", "market_title": "", "reason": "LLM 判定不下注：此爆炸事件與俄烏外交會議的關係不大，市場定價也未明顯受此新聞影響。"}
 {"strategy": "trend", "trend_id": "非农远逊预期美债收益率下行美股科技大跌英伟达重挫8量子计算回撤", "trend_title": "非农远逊预期，美债收益率下行，美股科技大跌，英伟达重挫8%，量子计算回撤", "market_title": "US recession by end of 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "委内瑞拉反对派顾问称被撤销的委内瑞拉石油合同可能重新进入公开招标程序", "trend_title": "委内瑞拉反对派顾问称，被撤销的委内瑞拉石油合同可能重新进入公开招标程序。", "market_title": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in December?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "美国11月非农爆冷减少6000人美联储明年加息节奏添变数", "trend_title": "美国11月非农爆冷减少6000人 美联储明年加息节奏添变数", "market_title": "", "reason": "LLM 判定不下注：此熱門話題討論的是美國11月非農就業數據，以及其對美聯儲未來加息節奏的影響。然而，所有候選市場都與2027年1月的聯儲利"}
+{"strategy": "trend", "trend_id": "英伟达确认因黄仁勋风波推迟提交季度报告", "trend_title": "英伟达确认因黄仁勋风波推迟提交季度报告", "market_title": "", "reason": "LLM 判定不下注：該熱門話題提到英偉達因“黃仁勳風波”推遲提交季度報告。然而，候選市場都與英偉達董事會成員變動或中國晶片出貨時間相關，與該"}
+{"strategy": "trend", "trend_id": "美国11月非农远逊预期就业人数下降06万人前两月合计下修78万人美债收益率走低", "trend_title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低", "market_title": "US recession by end of 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
