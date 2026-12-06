@@ -8839,3 +8839,10 @@
 {"strategy": "trend", "trend_id": "伯恩斯坦deepseek华为联手击穿了英伟达cuda的在中国的护城河", "trend_title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！", "market_title": "", "reason": "LLM 判定不下注：此話題討論的是中國市場 Nvidia 的競爭格局，與 Nvidia 董事會成員異動無關。"}
 {"strategy": "trend", "trend_id": "俄最新核动力破冰船下水普京发声", "trend_title": "俄最新核动力破冰船下水，普京发声", "market_title": "", "reason": "LLM 判定不下注：這則新聞是關於俄羅斯新的核動力破冰船下水，並非關於俄烏的外交會議。因此，與提供的市場均無關聯。"}
 {"strategy": "trend", "trend_id": "普京同吉尔吉斯斯坦总统通电话并向其致以生日祝贺", "trend_title": "普京同吉尔吉斯斯坦总统通电话并向其致以生日祝贺", "market_title": "", "reason": "LLM 判定不下注：此話題僅為例行性的生日祝賀，與俄烏外交會議無任何直接關聯，市場無從反應。"}
+{"strategy": "trend", "trend_id": "纽约时报特朗普力挺黄仁勋复职遭两党施压选后影响力正面临考验", "trend_title": "纽约时报：特朗普力挺黄仁勋复职遭两党施压，选后影响力正面临考验", "market_title": "", "reason": "LLM 判定不下注：該話題是關於紐約時報報導特朗普面臨的政治壓力，與候選市場中關於特朗普在特定日期發布多少則 Truth Social 貼文"}
+{"strategy": "trend", "trend_id": "俄外交部俄罗斯对北极任何国家都不构成威胁", "trend_title": "俄外交部：俄罗斯对北极任何国家都不构成威胁", "market_title": "", "reason": "LLM 判定不下注：這則新聞是關於俄羅斯對北極的立場，與俄烏外交會議的市場完全無關。"}
+{"strategy": "trend", "trend_id": "美国司法部称暂无英伟达及黄仁勋犯罪证据", "trend_title": "美国司法部称暂无英伟达及黄仁勋犯罪证据", "market_title": "", "reason": "LLM 判定不下注：該熱門話題是關於美國司法部對英偉達及其 CEO 黃仁勳的調查，指出目前沒有犯罪證據。然而，所有候選市場都與『英偉達董事會"}
+{"strategy": "trend", "trend_id": "senatoraocchuckschumersretirementavoidsabrewing2028challenge", "trend_title": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge", "market_title": "", "reason": "LLM 判定不下注：此新聞關於 AOC 是否會挑戰 Schumer 在 2028 年的參議員職位，與 NATO 組織的動態無關。"}
+{"strategy": "trend", "trend_id": "下周重磅日程美联储加不加加多少", "trend_title": "下周重磅日程：美联储加不加？加多少？", "market_title": "", "reason": "LLM 判定不下注：該熱門話題討論的是「下周」的聯準會利率決策，而所有候選市場的預測時間點都在「2027 年」，時間上完全不符，因此無法判斷"}
+{"strategy": "trend", "trend_id": "美中情局局长大致证实黄乐与中国情报机构有关联", "trend_title": "美中情局局长大致证实黄乐与中国情报机构有关联", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是美國情報機構負責人關於中國情報機構的言論，與提供的所有候選市場（AI協議、中國軍工公司名單、特定公司芯片使"}
+{"strategy": "trend", "trend_id": "美国司法部长美方未发现英伟达违反法律的证据", "trend_title": "美国司法部长：美方未发现英伟达违反法律的证据", "market_title": "", "reason": "LLM 判定不下注：話題是關於美國司法部長聲明未發現英偉達違反法律的證據，這是一個積極消息，與董事會成員變動的市場無關。因此，無法從話題中判"}
