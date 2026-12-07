@@ -8850,3 +8850,7 @@
 {"strategy": "trend", "trend_id": "eisenkotsayshesreadytoformisraeligovernment", "trend_title": "Eisenkot says he's ready to form Israeli government", "market_title": "", "reason": "LLM 判定不下注：Eisenkot 準備組建以色列政府與停火協議的直接關聯性不大，且話題本身並未提供任何新資訊以判斷停火協議的走向。"}
 {"strategy": "trend", "trend_id": "本周重磅日程美联储加不加加多少", "trend_title": "本周重磅日程：美联储加不加？加多少？", "market_title": "", "reason": "LLM 判定不下注：該熱門話題關注的是本周（近期）美聯儲的利率決策，而所有候選市場均涉及2027年的利率變動，時間週期嚴重錯配，因此無法判斷"}
 {"strategy": "trend", "trend_id": "英国前首相认为法国大选后欧洲可能爆发政治危机", "trend_title": "英国前首相认为法国大选后欧洲可能爆发政治危机", "market_title": "", "reason": "LLM 判定不下注：這條熱門話題討論的是英國前首相對法國大選後歐洲政治危機的擔憂，與瑞士聯邦委員會補選的兩個市場完全無關。"}
+{"strategy": "trend", "trend_id": "中共中央政治局召开会议分析研究2027年经济工作研究部署党风廉政建设和反腐败工作中共中央总书记习近平主持会议", "trend_title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议", "market_title": "China coup attempt before 2028?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "eisenkotsayshehasformedagovernmenttoreplacenetanyahuasisraelipm", "trend_title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM", "market_title": "", "reason": "LLM 判定不下注：話題是關於以色列總理更迭，與候選市場的停火協議無關。"}
+{"strategy": "trend", "trend_id": "德国联邦情报局计划向乌克兰传递俄罗斯境内目标坐标", "trend_title": "德国联邦情报局计划向乌克兰传递俄罗斯境内目标坐标", "market_title": "", "reason": "LLM 判定不下注：該熱門話題關於德國情報局向烏克蘭傳遞俄羅斯境內目標座標，這是一個軍事情報支援的訊息，與候選市場中關於『俄烏外交會議』的時"}
+{"strategy": "trend", "trend_id": "加州法官初步认定特斯拉工厂歧视非裔员工", "trend_title": "加州法官初步认定特斯拉工厂歧视非裔员工", "market_title": "", "reason": "LLM 判定不下注：該話題是關於特斯拉工廠歧視訴訟的初步認定，與所有候選市場（均為特斯拉與 SpaceX 合併或特定產品/交付量預測）均無關"}
