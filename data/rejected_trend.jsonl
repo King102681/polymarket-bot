@@ -8846,3 +8846,7 @@
 {"strategy": "trend", "trend_id": "下周重磅日程美联储加不加加多少", "trend_title": "下周重磅日程：美联储加不加？加多少？", "market_title": "", "reason": "LLM 判定不下注：該熱門話題討論的是「下周」的聯準會利率決策，而所有候選市場的預測時間點都在「2027 年」，時間上完全不符，因此無法判斷"}
 {"strategy": "trend", "trend_id": "美中情局局长大致证实黄乐与中国情报机构有关联", "trend_title": "美中情局局长大致证实黄乐与中国情报机构有关联", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是美國情報機構負責人關於中國情報機構的言論，與提供的所有候選市場（AI協議、中國軍工公司名單、特定公司芯片使"}
 {"strategy": "trend", "trend_id": "美国司法部长美方未发现英伟达违反法律的证据", "trend_title": "美国司法部长：美方未发现英伟达违反法律的证据", "market_title": "", "reason": "LLM 判定不下注：話題是關於美國司法部長聲明未發現英偉達違反法律的證據，這是一個積極消息，與董事會成員變動的市場無關。因此，無法從話題中判"}
+{"strategy": "trend", "trend_id": "特朗普威胁对未在美设厂企业征收最高300关税", "trend_title": "特朗普威胁对未在美设厂企业征收最高300%关税", "market_title": "", "reason": "LLM 判定不下注：該熱門話題與候選市場之間沒有關聯性。話題是關於特朗普總統提出的關稅政策，而市場是關於他發布社群媒體帖子的數量，兩者風馬牛"}
+{"strategy": "trend", "trend_id": "eisenkotsayshesreadytoformisraeligovernment", "trend_title": "Eisenkot says he's ready to form Israeli government", "market_title": "", "reason": "LLM 判定不下注：Eisenkot 準備組建以色列政府與停火協議的直接關聯性不大，且話題本身並未提供任何新資訊以判斷停火協議的走向。"}
+{"strategy": "trend", "trend_id": "本周重磅日程美联储加不加加多少", "trend_title": "本周重磅日程：美联储加不加？加多少？", "market_title": "", "reason": "LLM 判定不下注：該熱門話題關注的是本周（近期）美聯儲的利率決策，而所有候選市場均涉及2027年的利率變動，時間週期嚴重錯配，因此無法判斷"}
+{"strategy": "trend", "trend_id": "英国前首相认为法国大选后欧洲可能爆发政治危机", "trend_title": "英国前首相认为法国大选后欧洲可能爆发政治危机", "market_title": "", "reason": "LLM 判定不下注：這條熱門話題討論的是英國前首相對法國大選後歐洲政治危機的擔憂，與瑞士聯邦委員會補選的兩個市場完全無關。"}
