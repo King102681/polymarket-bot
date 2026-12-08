@@ -8862,3 +8862,6 @@
 {"strategy": "trend", "trend_id": "中国国防部美方应慎之又慎处理台湾问题", "trend_title": "中国国防部：美方应慎之又慎处理台湾问题", "market_title": "Will China blockade Taiwan by December 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "twoyearsafterassadoptimismgiveswaytorealisminsyria", "trend_title": "Two years after Assad, optimism gives way to realism in Syria", "market_title": "", "reason": "LLM 判定不下注：話題討論的是敘利亞國內的現實情況，與以色列的軍事行動無關，因此沒有對應的市場。"}
 {"strategy": "trend", "trend_id": "网络炸锅anthropicceo承认幕后推动ai法案网友质疑抹黑英伟达和黄仁勋就因为害怕开源模型", "trend_title": "网络炸锅！Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是 Anthropic CEO 被指控在幕後推動 AI 法案，並可能對開源模型和英偉達施壓。這與候選市場中關"}
+{"strategy": "trend", "trend_id": "台湾政府同意上海团访台参加双城论坛", "trend_title": "台湾政府同意上海团访台参加双城论坛", "market_title": "", "reason": "LLM 判定不下注：此話題是關於上海代表團訪問台灣參加雙城論壇，與候選市場「中國是否會封鎖台灣」或「賴清德是否會訪問美國」的關聯性非常低，不"}
+{"strategy": "trend", "trend_id": "openai与anthropic公开模型研发速度指标", "trend_title": "OpenAI与Anthropic公开模型研发速度指标", "market_title": "", "reason": "LLM 判定不下注：話題關於OpenAI與Anthropic公開模型研發速度指標，與候選市場中關於OpenAI IPO時間及市值預期無直接關"}
+{"strategy": "trend", "trend_id": "纽约时报起诉spacexsi擅用新闻训练grok", "trend_title": "纽约时报起诉SpaceXSI擅用新闻训练Grok", "market_title": "", "reason": "LLM 判定不下注：此新聞內容是關於紐約時報起訴 SpaceX 擅用新聞訓練 AI 模型，與候選市場中所有關於 Tesla/SpaceX 合"}
