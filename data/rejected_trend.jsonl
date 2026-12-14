@@ -8920,3 +8920,9 @@
 {"strategy": "trend", "trend_id": "艾森科特拟设国家调查委员会调查哈马斯袭击安全失误", "trend_title": "艾森科特拟设国家调查委员会调查哈马斯袭击安全失误", "market_title": "", "reason": "LLM 判定不下注：這則新聞討論的是以色列對哈馬斯襲擊的安全失誤展開調查，與候選市場中關於美國民主黨贏得選舉以及以哈停火協議的內容無關。"}
 {"strategy": "trend", "trend_id": "openai炸场看完gpt63实测冯骥用惨绝人寰概括其感受但他劝人别焦虑靠ai获得竞争力基本是幻觉", "trend_title": "OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是GPT-6.3的實測感受和對AI競爭力的看法，但候選市場均為OpenAI的IPO時間和市值預期，與話題的直"}
 {"strategy": "trend", "trend_id": "媒体欧洲官员曾力促泽连斯基出席g20峰会但未能如愿", "trend_title": "媒体：欧洲官员曾力促泽连斯基出席G20峰会 但未能如愿", "market_title": "Next Russia-Ukraine-EU Trilateral Diplomatic Meeting by January 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "日报社论高市美化侵略战争非常危险", "trend_title": "日报社论：高市美化侵略战争非常危险", "market_title": "", "reason": "LLM 判定不下注：该话题是关于日本媒体社论批评美化侵略战争的危险性，与任何一项日本地方选举都无关。"}
+{"strategy": "trend", "trend_id": "中国稀土出口管制威胁英伟达芯片生产", "trend_title": "中国稀土出口管制威胁英伟达芯片生产", "market_title": "", "reason": "LLM 判定不下注：該熱門話題關於中國稀土出口管制對輝達（NVIDIA）的潛在影響，而所有候選市場均為關於輝達董事會成員變動或出口管制罰款的"}
+{"strategy": "trend", "trend_id": "习近平对甘肃58级地震作出重要指示", "trend_title": "习近平对甘肃5.8级地震作出重要指示", "market_title": "", "reason": "信心 0.20 < 0.35：习近平指示处理地震是国内事务，与“中国政变”的猜测关联性极低，且可能性很小，当前"}
+{"strategy": "trend", "trend_id": "dncpicksphiladelphiafor2028convention", "trend_title": "DNC picks Philadelphia for 2028 convention", "market_title": "", "reason": "LLM 判定不下注：熱門話題是關於 DNC 在 2028 年選擇費城作為會議地點，這與通膨數據無關，因此不選擇任何市場。"}
+{"strategy": "trend", "trend_id": "burnhamwillcalloutputinifhejoinsg20viavideo", "trend_title": "Burnham will call out Putin if he joins G20 via video", "market_title": "", "reason": "LLM 判定不下注：該話題是關於 G20 會議，候選市場都是關於俄烏外交會議的日期，兩者關聯性不高。且話題本身並未提供明確的新資訊，不足以判"}
+{"strategy": "trend", "trend_id": "俄总统特别代表俄罗斯对与主权国家合作持开放态度", "trend_title": "俄总统特别代表：俄罗斯对与主权国家合作持开放态度", "market_title": "", "reason": "LLM 判定不下注：這則新聞是俄羅斯對與主權國家合作的普遍性聲明，並未提及俄烏兩國或與歐盟的三方會談，因此與所有候選市場關聯性不高，無法判斷"}
