@@ -9008,3 +9008,8 @@
 {"strategy": "trend", "trend_id": "专家欧洲不太可能有能力对俄罗斯开战", "trend_title": "专家：欧洲不太可能有能力对俄罗斯开战", "market_title": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "华为据报明年ai晶片出货量翻倍英伟达出口受限成重要窗口期", "trend_title": "华为据报明年AI晶片出货量翻倍 英伟达出口受限成重要窗口期", "market_title": "Will NVIDIA resume China AI chip shipments by June 30, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "刘慈欣小说三体首个直译自中文原著的俄语版本将在俄罗斯发布", "trend_title": "刘慈欣小说《三体》首个直译自中文原著的俄语版本将在俄罗斯发布", "market_title": "", "reason": "LLM 判定不下注：该热门话题是关于刘慈欣小说《三体》的俄语版本发布，这与所有俄罗斯-乌克兰高级外交会议的候选市场完全无关。因此，无法从中挑"}
+{"strategy": "trend", "trend_id": "美光绩后重挫无阻美股指三连涨anthropic大涨市值首破2万亿布油三连涨", "trend_title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨", "market_title": "Will Anthropic (ANT) 2027 revenue be above $140B?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "美参议院民主党领袖誓言限制人工智能", "trend_title": "美参议院民主党领袖誓言限制人工智能", "market_title": "", "reason": "LLM 判定不下注：話題提到『限制人工智能』，但候選市場皆為 TRACE Act 的通過時間，兩者之間沒有直接關聯性。TRACE Act 主"}
+{"strategy": "trend", "trend_id": "以色列第12频道称艾森科特拟限哈马斯四个月解除武装", "trend_title": "以色列第12频道称艾森科特拟限哈马斯四个月解除武装", "market_title": "Israel x Hamas ceasefire cancelled by December 31?", "reason": "進場價 0.999 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "threebugsinanthropicsverifiedrattleparser", "trend_title": "Three bugs in Anthropic's verified Rattle parser", "market_title": "", "reason": "LLM 判定不下注：該話題是關於 Anthropic 的 Rattle 解析器存在三個 bug，與提供的市場（均為 Anthropic 的營"}
+{"strategy": "trend", "trend_id": "澳大利亚央行抛售约36吨黄金近储备量的一半", "trend_title": "澳大利亚央行抛售约36吨黄金，近储备量的一半", "market_title": "Will Gold (XAUUSD) hit (LOW) $3,500 in December?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
