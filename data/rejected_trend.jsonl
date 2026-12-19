@@ -9015,3 +9015,6 @@
 {"strategy": "trend", "trend_id": "澳大利亚央行抛售约36吨黄金近储备量的一半", "trend_title": "澳大利亚央行抛售约36吨黄金，近储备量的一半", "market_title": "Will Gold (XAUUSD) hit (LOW) $3,500 in December?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "俄国防部俄军击中向乌军工企业供电的变电站和热电厂", "trend_title": "俄国防部：俄军击中向乌军工企业供电的变电站和热电厂", "market_title": "", "reason": "LLM 判定不下注：該話題是關於俄軍襲擊發電設施，與俄烏兩國外交會議的市場沒有直接關聯。"}
 {"strategy": "trend", "trend_id": "媒体乌克兰外交部被扎卢日内辞职声明打个措手不及", "trend_title": "媒体：乌克兰外交部被扎卢日内辞职声明打个措手不及", "market_title": "", "reason": "LLM 判定不下注：该话题涉及乌克兰外交部被扎卢日内辞职声明打个措手不及，但候选市场皆为“俄罗斯-乌克兰高级外交会议”的预测，该话题与外交会"}
+{"strategy": "trend", "trend_id": "vancefaceshisbiggeststageyetasheweighs2028whitehouserun", "trend_title": "Vance faces his biggest stage yet as he weighs 2028 White House run", "market_title": "Will J.D. Vance announce a presidential run by March 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "总统府韩国总统呼吁美国加快核潜艇谈判", "trend_title": "总统府：韩国总统呼吁美国加快核潜艇谈判", "market_title": "", "reason": "LLM 判定不下注：這則新聞是關於韓國總統呼籲美國加快核潛艇談判，與韓國央行的利率決策或通膨預期無直接關聯。因此，無法從這則新聞中判斷出任何"}
+{"strategy": "trend", "trend_id": "乌克兰真理报称扎卢日内辞去驻英大使职务", "trend_title": "乌克兰真理报称扎卢日内辞去驻英大使职务", "market_title": "", "reason": "LLM 判定不下注：此話題涉及烏克蘭軍事領導人離職，但所有候選市場均為『俄烏高級外交會議』的時程。話題與市場關聯性極低，無法判斷方向或信心。"}
