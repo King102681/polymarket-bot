@@ -9053,3 +9053,10 @@
 {"strategy": "trend", "trend_id": "freshstrikesonputinscrimeanbridgehaltrailtrafficukrainesays", "trend_title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says", "market_title": "", "reason": "LLM 判定不下注：此話題為針對克里米亞大橋的軍事攻擊，與候選市場中關於外交會議的地點及時間無直接關聯，市場定價未被此話題影響。"}
 {"strategy": "trend", "trend_id": "伊朗战争加剧中国对美国乙烷的依赖", "trend_title": "伊朗战争加剧中国对美国乙烷的依赖", "market_title": "", "reason": "LLM 判定不下注：話題重點是中國對美國乙烷(能源)的依賴增加,源於伊朗局勢升溫導致全球能源供應風險。但所有候選市場均聚焦於『伊朗核協議談判"}
 {"strategy": "trend", "trend_id": "俄军扬言数月内攻占乌克兰扎波罗热市", "trend_title": "俄军扬言数月内攻占乌克兰扎波罗热市", "market_title": "", "reason": "LLM 判定不下注：該熱門話題是關於俄軍進攻特定城市，與候選市場的「外交會議」無關。"}
+{"strategy": "trend", "trend_id": "以色列总理埃森科特不会向伊朗做出任何让步", "trend_title": "以色列总理埃森科特：不会向伊朗做出任何让步。", "market_title": "", "reason": "LLM 判定不下注：話題內容為以色列總理埃森科特關於不向伊朗讓步的聲明，與候選市場中關於美國民主黨選舉結果以及以哈停火協議的內容無關，因此選"}
+{"strategy": "trend", "trend_id": "习近平肯定李家超工作要求保持香港大局稳定增强新动能", "trend_title": "习近平肯定李家超工作 要求保持香港大局稳定增强新动能", "market_title": "", "reason": "LLM 判定不下注：这条新闻是关于习近平对李家超工作的肯定，并要求香港稳定和发展新动能。这与候选市场中关于美中 AI 协议、中国政变、特朗普"}
+{"strategy": "trend", "trend_id": "媒体乌克兰在非洲帮助与基地组织有关联的武装团伙", "trend_title": "媒体：乌克兰在非洲帮助与“基地组织”有关联的武装团伙", "market_title": "", "reason": "LLM 判定不下注：該話題內容關於烏克蘭在非洲的軍事行動，並提及與基地組織有關聯的武裝團伙。這與候選市場中所有關於俄烏外交會議的地點和時間的"}
+{"strategy": "trend", "trend_id": "anthropic研究封锁引发科技界集体反对英伟达马斯克与sacks加入声讨", "trend_title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨", "market_title": "", "reason": "LLM 判定不下注：該熱門話題主要討論 Anthropic 研究被封鎖事件及其引發的反對聲浪，這是一個關於公司營運策略或外部評價的事件，與其"}
+{"strategy": "trend", "trend_id": "以色列总理埃森科特将尽一切努力阻止伊朗获得核武器", "trend_title": "以色列总理埃森科特：将尽一切努力阻止伊朗获得核武器。", "market_title": "", "reason": "LLM 判定不下注：這則新聞是關於以色列總理關於阻止伊朗核武的聲明，與候選市場關於美國民主黨選舉結果及以色列與哈馬斯停火協議的議題完全無關。"}
+{"strategy": "trend", "trend_id": "伊朗借数十亿美元黄金规避美国制裁", "trend_title": "伊朗借数十亿美元黄金规避美国制裁", "market_title": "Will Iran Reconstruction Funding be in a US-Iran deal before 2028?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "普京俄罗斯与独联体国家开展和平利用原子能领域合作", "trend_title": "普京：俄罗斯与独联体国家开展和平利用原子能领域合作", "market_title": "", "reason": "LLM 判定不下注：此新聞關於俄羅斯與獨聯體國家在核能領域的合作，與候選市場中提出的『俄烏兩國高級外交會議地點』無關。"}
