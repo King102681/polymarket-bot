@@ -9102,3 +9102,6 @@
 {"strategy": "trend", "trend_id": "因出口管制违规风险标普将英伟达评级下调至aa", "trend_title": "因出口管制违规风险标普将英伟达评级下调至“AA-”", "market_title": "Will NVIDIA resume China AI chip shipments by March 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "欧洲选举结果凸显政治向右转趋势", "trend_title": "欧洲选举结果凸显政治向右转趋势", "market_title": "", "reason": "LLM 判定不下注：熱門話題討論的是歐洲選舉結果中的政治向右轉趨勢，涉及歐洲政治格局。而所有候選市場都是針對美國密西西比州、路易斯安那州和肯"}
 {"strategy": "trend", "trend_id": "特朗普称打伊朗是一次完美攻击", "trend_title": "特朗普称打伊朗是一次完美攻击", "market_title": "", "reason": "LLM 判定不下注：熱門話題為特朗普評論對伊朗軍事行動，涉及外交與軍事政策。三個候選市場都是關於彈劾程序的政治事件，兩者缺乏直接因果關係。軍"}
+{"strategy": "trend", "trend_id": "英伟达nvdao盘前直线拉升现涨近1spacexspcxo涨17", "trend_title": "英伟达(NVDA.O)盘前直线拉升，现涨近1%。SpaceX(SPCX.O)涨1.7%。", "market_title": "Nvidia market cap above $4T end of 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "aretheusandisraelshiftingstrategyinthewaroniran", "trend_title": "Are the US and Israel shifting strategy in the war on Iran?", "market_title": "", "reason": "LLM 判定不下注：話題討論的是美國和以色列在對抗伊朗的戰略轉變，而候選市場則關於美國民主黨在國會的選舉結果以及以色列與哈瑪斯之間的停火協議"}
+{"strategy": "trend", "trend_id": "俄防空系统过去一昼夜击落1242架乌军无人机", "trend_title": "俄防空系统过去一昼夜击落1242架乌军无人机", "market_title": "", "reason": "LLM 判定不下注：此話題是關於俄羅斯防空系統擊落烏軍無人機的戰報，與候選市場中所有關於『俄烏外交會議』的預測完全無關。"}
