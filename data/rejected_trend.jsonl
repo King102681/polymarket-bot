@@ -9164,3 +9164,5 @@
 {"strategy": "trend", "trend_id": "俄高级外交官国际原子能机构专家驻守扎波罗热核电站对乌军袭击该电站形成牵制", "trend_title": "俄高级外交官：国际原子能机构专家驻守扎波罗热核电站对乌军袭击该电站形成牵制", "market_title": "", "reason": "LLM 判定不下注：话题涉及扎波罗热核电站，但所有市场都关于俄乌高级外交会议，两者没有直接关联。"}
 {"strategy": "trend", "trend_id": "zelenskywarnsofpotentialmassiverussianstrikesaheadofnextceasefire", "trend_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire", "market_title": "Next Russia-Ukraine senior diplomatic meeting by January 15, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "伊拉克军队因亲伊朗组织的威胁已进入高度戒备状态", "trend_title": "伊拉克军队因亲伊朗组织的威胁已进入高度戒备状态", "market_title": "", "reason": "LLM 判定不下注：該話題關於伊拉克軍隊的戒備狀態，與美國與伊朗的核協議市場無直接關聯。"}
+{"strategy": "trend", "trend_id": "当地时间周日以色列总理埃森科特将召集一次由国家安全委员会牵头的特别会议讨论暴力和煽动仇恨问题", "trend_title": "当地时间周日，以色列总理埃森科特将召集一次由国家安全委员会牵头的“特别会议”，讨论暴力和煽动仇恨问题。", "market_title": "", "reason": "LLM 判定不下注：话题关于以色列总理召开会议讨论暴力和仇恨问题，与民主党是否横扫参众两院以及哈马斯是否同意停火阶段二无关。"}
+{"strategy": "trend", "trend_id": "中国ai公司拒绝向anthropic授权", "trend_title": "中国AI公司拒绝向Anthropic授权", "market_title": "", "reason": "LLM 判定不下注：該話題是關於中國AI公司拒絕向Anthropic授權，但候選市場皆為Anthropic的營收預測，並無直接關聯性。"}
