@@ -9180,3 +9180,8 @@
 {"strategy": "trend", "trend_id": "以色列央行行长亚龙宣布辞职并留任至2027年3月", "trend_title": "以色列央行行长亚龙宣布辞职并留任至2027年3月", "market_title": "", "reason": "LLM 判定不下注：此話題為以色列央行行長辭職，與候選市場中關於美國民主黨在國會的選舉結果以及以色列與哈馬斯之間停火協議的市場沒有直接關聯性"}
 {"strategy": "trend", "trend_id": "funeralheldforhezbollahcommanderkilledinisraelistrike", "trend_title": "Funeral held for Hezbollah commander killed in Israeli strike", "market_title": "", "reason": "LLM 判定不下注：該話題是關於黎巴嫩真主黨指揮官的葬禮，與美國民主黨在國會的選舉以及以色列與哈馬斯的停火協議無關。"}
 {"strategy": "trend", "trend_id": "专家认为人工智能发展在2026年实现突破", "trend_title": "专家认为人工智能发展在2026年实现突破", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是人工智能發展的突破，與候選市場中提到的公司違約風險無關。"}
+{"strategy": "trend", "trend_id": "俄外交部亚美尼亚人民应当在欧亚经济联盟和欧盟之间做出选择", "trend_title": "俄外交部：亚美尼亚人民应当在欧亚经济联盟和欧盟之间做出选择", "market_title": "", "reason": "LLM 判定不下注：這則熱門話題與歐洲經濟聯盟和歐盟選擇有關，但所有候選市場都關於2028年捷克總統大選，主題完全無關。"}
+{"strategy": "trend", "trend_id": "特朗普称将很快颁令禁止资金汇往索马里", "trend_title": "特朗普称将很快颁令禁止资金汇往索马里", "market_title": "", "reason": "LLM 判定不下注：此話題是關於特朗普計劃禁止資金匯往索馬里，與候選市場的特朗普被彈劾或罷免無關。"}
+{"strategy": "trend", "trend_id": "gazadoctorhussamabusafiaentersthirdyearinisraelidetention", "trend_title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention", "market_title": "", "reason": "LLM 判定不下注：這則新聞提到加薩醫生被以色列拘留，但這與候選市場關於美國民主黨選舉結果和以哈停火的預測無關，因此不選任何市場。"}
+{"strategy": "trend", "trend_id": "北约一架飞机在乌克兰和波兰边境侦察", "trend_title": "北约一架飞机在乌克兰和波兰边境侦察", "market_title": "", "reason": "LLM 判定不下注：此話題關於北約飛機在邊境偵察，與俄烏外交會議的市場標題無直接關聯，無法判斷市場方向。"}
+{"strategy": "trend", "trend_id": "中国ai公司扩大华为芯片应用以减少英伟达依赖", "trend_title": "中国AI公司扩大华为芯片应用以减少英伟达依赖", "market_title": "", "reason": "LLM 判定不下注：該熱門話題討論的是中國AI公司減少對NVIDIA芯片的依賴，這與NVIDIA的破產、董事會成員變動或股價表現等候選市場沒"}
