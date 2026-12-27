@@ -9166,3 +9166,6 @@
 {"strategy": "trend", "trend_id": "伊拉克军队因亲伊朗组织的威胁已进入高度戒备状态", "trend_title": "伊拉克军队因亲伊朗组织的威胁已进入高度戒备状态", "market_title": "", "reason": "LLM 判定不下注：該話題關於伊拉克軍隊的戒備狀態，與美國與伊朗的核協議市場無直接關聯。"}
 {"strategy": "trend", "trend_id": "当地时间周日以色列总理埃森科特将召集一次由国家安全委员会牵头的特别会议讨论暴力和煽动仇恨问题", "trend_title": "当地时间周日，以色列总理埃森科特将召集一次由国家安全委员会牵头的“特别会议”，讨论暴力和煽动仇恨问题。", "market_title": "", "reason": "LLM 判定不下注：话题关于以色列总理召开会议讨论暴力和仇恨问题，与民主党是否横扫参众两院以及哈马斯是否同意停火阶段二无关。"}
 {"strategy": "trend", "trend_id": "中国ai公司拒绝向anthropic授权", "trend_title": "中国AI公司拒绝向Anthropic授权", "market_title": "", "reason": "LLM 判定不下注：該話題是關於中國AI公司拒絕向Anthropic授權，但候選市場皆為Anthropic的營收預測，並無直接關聯性。"}
+{"strategy": "trend", "trend_id": "毛泽东曾孙发表署名文章忠诚践行习近平训词", "trend_title": "毛泽东曾孙发表署名文章：忠诚践行习近平训词", "market_title": "", "reason": "信心 0.10 < 0.35：雖然毛澤東曾孫的發文與政治動態有關，但其內容『忠誠踐行習近平訓詞』，這表明的是政"}
+{"strategy": "trend", "trend_id": "hezbollahstopmilitarycommandertargetedinairstrikeisraelsays", "trend_title": "Hezbollah's top military commander targeted in air strike, Israel says", "market_title": "", "reason": "LLM 判定不下注：該話題涉及以色列和哈馬斯的衝突，但與候選市場中關於美國民主黨選舉結果和停火協議的議題關聯性不高，無法判斷市場方向。"}
+{"strategy": "trend", "trend_id": "俄常驻联合国代表联合国人权高专办无视俄方发出的前往乌军炮击地点实地查看的邀请", "trend_title": "俄常驻联合国代表：联合国人权高专办无视俄方发出的前往乌军炮击地点实地查看的邀请", "market_title": "", "reason": "LLM 判定不下注：該話題是關於俄羅斯常駐聯合國代表針對烏克蘭炮擊地點實地查看的邀請，但候選市場皆是關於俄烏之間的外交會議時間和地點，與當前"}
