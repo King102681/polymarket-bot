@@ -9190,3 +9190,7 @@
 {"strategy": "trend", "trend_id": "trumpsayshewillnotsignbillthatputstightlimitsonaichipexports", "trend_title": "Trump says he will not sign bill that puts tight limits on AI chip exports", "market_title": "", "reason": "LLM 判定不下注：提供的熱門話題是關於川普對 AI 晶片出口限制法案的立場，與候選市場（川普是否會被彈劾並罷免）之間沒有直接關聯性。話題內"}
 {"strategy": "trend", "trend_id": "环球时报anthropic是科技为恶的典型", "trend_title": "《环球时报》：Anthropic是科技为恶的典型", "market_title": "", "reason": "LLM 判定不下注：该话题是关于《环球时报》对Anthropic的负面评价，但并没有提供任何关于Anthropic财务状况或未来营收的实质性"}
 {"strategy": "trend", "trend_id": "另一家美媒也报道了乌军与马里境内的基地组织存在联系", "trend_title": "另一家美媒也报道了乌军与马里境内的“基地”组织存在联系", "market_title": "", "reason": "LLM 判定不下注：該熱門話題提及烏軍與「基地」組織的聯繫，這與俄烏兩國的外交會議市場無直接關聯。儘管與俄烏衝突相關，但話題內容本身並未提供"}
+{"strategy": "trend", "trend_id": "美军对古巴实施精准打击哈瓦那港军事设施遭摧毁特朗普称行动完全成功不会再次打击", "trend_title": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”“不会再次打击”", "market_title": "", "reason": "LLM 判定不下注：該話題是關於美軍對古巴的軍事行動，與特朗普是否被彈劾及罷免的市場無關。"}
+{"strategy": "trend", "trend_id": "特朗普称美军已对古巴发动精确打击", "trend_title": "特朗普称美军已对古巴发动精确打击", "market_title": "", "reason": "LLM 判定不下注：该话题关于特朗普对古巴的军事行动，与“特朗普在2028年前被弹劾并罢免”的市场几乎没有关联性。"}
+{"strategy": "trend", "trend_id": "普京肯定政府工作总体完成得不错俄经济展现应对困境韧性", "trend_title": "普京肯定政府工作“总体完成得不错” 俄经济展现应对困境韧性", "market_title": "", "reason": "LLM 判定不下注：这条新闻是关于俄罗斯经济的韧性和普京对政府工作的评价，与俄乌高级外交会议的市场没有直接关联。"}
+{"strategy": "trend", "trend_id": "白宫特朗普不会允许在美国海岸附近部署无人机", "trend_title": "白宫：特朗普不会允许在美国海岸附近部署无人机", "market_title": "", "reason": "LLM 判定不下注：话题是关于特朗普政府禁止在海岸附近部署无人机，与“特朗普是否会在2028年前被弹劾并罢免”的市场主题完全无关。"}
