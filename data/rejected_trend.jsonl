@@ -9204,3 +9204,6 @@
 {"strategy": "trend", "trend_id": "potential2028democratsseizeontrumpscubastrikes", "trend_title": "Potential 2028 Democrats seize on Trump’s Cuba strikes", "market_title": "", "reason": "LLM 判定不下注：此話題關於民主黨可能利用川普過去在古巴的行動作為政治攻擊手段，以爭取 2028 年的選舉優勢。這與川普是否被彈劾或解職的"}
 {"strategy": "trend", "trend_id": "普京会见斯洛伐克总理菲佐", "trend_title": "普京会见斯洛伐克总理菲佐", "market_title": "", "reason": "LLM 判定不下注：此話題為普京與斯洛伐克總理的會晤，與俄烏之間的外交會議無直接關聯，因此無法判斷市場方向。"}
 {"strategy": "trend", "trend_id": "特朗普称鲁比奥正与古巴领导人直接会谈", "trend_title": "特朗普称鲁比奥正与古巴领导人直接会谈", "market_title": "", "reason": "LLM 判定不下注：此話題提及特朗普與古巴領導人會談，與他是否被彈劾或罷免的市場無關。"}
+{"strategy": "trend", "trend_id": "deeptalk古巴是特朗普的超级陷阱还是世纪大国交易", "trend_title": "DeepTalk：古巴是特朗普的“超级陷阱”，还是世纪大国交易？", "market_title": "", "reason": "信心 0.20 < 0.35：新聞討論古巴與美國的交易，與特朗普是否會被彈劾並罷免的市場關聯性不高，但由於討論"}
+{"strategy": "trend", "trend_id": "democratspushwarpowersmeasureaftertrumpsstrikesoncuba", "trend_title": "Democrats push war powers measure after Trump's strikes on Cuba", "market_title": "", "reason": "LLM 判定不下注：此話題關於民主黨推動戰力限制措施，以回應川普對古巴的軍事行動。候選市場均為關於川普彈劾的結果，與此話題無直接關聯。"}
+{"strategy": "trend", "trend_id": "特朗普对古行动可能进行到底", "trend_title": "特朗普：对古行动可能“进行到底”", "market_title": "Trump impeached and removed before 2028?", "reason": "進場價 0.999 不在 [0.1, 0.9]"}
