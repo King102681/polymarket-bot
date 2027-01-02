@@ -9286,3 +9286,10 @@
 {"strategy": "trend", "trend_id": "新一届美国国会1月3日中午上任民主党候任议长已放话终结伊朗战争暂停先进ai研发", "trend_title": "新一届美国国会1月3日中午上任，民主党候任议长已放话：终结伊朗战争、暂停先进AI研发", "market_title": "", "reason": "LLM 判定不下注：话题涉及美国国会新一届议长的表态，但候选市场均为2028年总统大选的党派归属预测，两者之间没有直接关联性。因此，无法判断"}
 {"strategy": "trend", "trend_id": "伊朗革命卫队巴林阿尔巴铝业公司发生爆炸现场升起滚滚浓烟", "trend_title": "伊朗革命卫队：巴林“阿尔巴”铝业公司发生爆炸，现场升起滚滚浓烟。", "market_title": "", "reason": "LLM 判定不下注：巴林铝业公司爆炸事件与伊朗核协议、铀浓缩等议题缺乏直接因果关系。该事件性质不清，难以判断是否为革命卫队所为或真实情况。即"}
 {"strategy": "trend", "trend_id": "伊朗法尔斯省至少13人在美以打击中身亡", "trend_title": "伊朗法尔斯省至少13人在美以打击中身亡", "market_title": "", "reason": "LLM 判定不下注：此話題報導伊朗在美以打擊中身亡事件，並未直接關聯至任何與伊朗核協議、濃縮鈾或重建資金相關的市場。因此，無法判斷其對市場價"}
+{"strategy": "trend", "trend_id": "以色列总理以美旨在打击伊朗核能力行动才刚开始", "trend_title": "以色列总理：以美旨在打击伊朗核能力 行动才刚开始", "market_title": "", "reason": "LLM 判定不下注：提供的熱門話題與候選市場無關。話題討論的是以色列與伊朗核能力，而市場則是關於美國民主黨在眾議院和參議院的選舉結果，以及以"}
+{"strategy": "trend", "trend_id": "台湾地方民代女性当选比例创24年新高", "trend_title": "台湾地方民代女性当选比例创24年新高", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是台灣地方民意代表的女性當選比例創新高，這與中國是否封鎖台灣、台灣總理的任免或繼任，以及特定政治人物的動向沒"}
+{"strategy": "trend", "trend_id": "俄外交部目前暂无俄罗斯公民因中东局势受伤的相关消息", "trend_title": "俄外交部：目前暂无俄罗斯公民因中东局势受伤的相关消息", "market_title": "", "reason": "LLM 判定不下注：該熱門話題是關於俄羅斯公民在中東局勢中是否受傷的消息，與俄烏外交會議市場完全無關。"}
+{"strategy": "trend", "trend_id": "美联储2027年轮值票委名单更新", "trend_title": "美联储2027年轮值票委名单更新", "market_title": "Will there be no change in Fed interest rates after the June 2027 meeting?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "usembassiesinsaudiarabiaqatariraqtargetediniranianattacks", "trend_title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks", "market_title": "US-Iran Nuclear Deal by December 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "克宫普京责成俄政府于6月1日前批准加快数据中心建设的计划", "trend_title": "克宫：普京责成俄政府于6月1日前批准加快数据中心建设的计划", "market_title": "", "reason": "LLM 判定不下注：該話題是關於俄羅斯政府加快數據中心建設的計劃，與俄烏外交會議的市場主題完全無關。"}
+{"strategy": "trend", "trend_id": "特朗普宣布美军打击古巴无人机导弹项目", "trend_title": "特朗普宣布美军打击古巴无人机导弹项目", "market_title": "", "reason": "LLM 判定不下注：此話題涉及特朗普政府的軍事行動，與候選市場中關於特朗普被彈劾和罷免的預測無直接關聯。"}
