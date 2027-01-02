@@ -9271,3 +9271,11 @@
 {"strategy": "trend", "trend_id": "特朗普对加拿大加税日媒怕波及日企", "trend_title": "特朗普对加拿大加税，日媒怕波及日企", "market_title": "", "reason": "LLM 判定不下注：该热门话题是关于特朗普对加拿大加税以及日媒对此的担忧，但所有候选市场都与特朗普被弹劾的可能性有关，两者之间没有直接关联。"}
 {"strategy": "trend", "trend_id": "特朗普称暂无迫在眉睫打击伊朗计划伊外长警告已备战", "trend_title": "特朗普称暂无“迫在眉睫”打击伊朗计划 伊外长警告已备战", "market_title": "", "reason": "LLM 判定不下注：此話題與伊朗局勢有關，而所有候選市場均為關於特朗普被彈劾的預測，兩者之間沒有直接關聯。"}
 {"strategy": "trend", "trend_id": "普京签署总统令授予越南文化部副部长友谊勋章", "trend_title": "普京签署总统令：授予越南文化部副部长友谊勋章", "market_title": "", "reason": "LLM 判定不下注：此話題為俄羅斯與越南之間的文化交流，與俄烏外交會議無關，因此排除所有市場。"}
+{"strategy": "trend", "trend_id": "美媒伊朗多名高层住所遭空袭最高领袖所在地下掩体亦被击中", "trend_title": "美媒：伊朗多名高层住所遭空袭，最高领袖所在地下掩体亦被击中", "market_title": "US-Iran Nuclear Deal by December 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "以色列国防军宣布开始与美国的联合对伊行动", "trend_title": "以色列国防军宣布开始与美国的联合对伊行动", "market_title": "", "reason": "LLM 判定不下注：提供的熱門話題是關於以色列與美國對伊朗的聯合軍事行動，這與候選市場中關於美國民主黨在眾議院和參議院的選舉結果以及以色列與"}
+{"strategy": "trend", "trend_id": "美国和以色列重启对伊朗多目标打击", "trend_title": "美国和以色列重启对伊朗多目标打击", "market_title": "", "reason": "LLM 判定不下注：話題描述美國和以色列對伊朗的打擊，但候選市場僅與美國民主黨在國會的選舉結果以及以色列和哈馬斯的停火協議有關，兩者之間沒有"}
+{"strategy": "trend", "trend_id": "伊朗首都德黑兰发生爆炸", "trend_title": "伊朗首都德黑兰发生爆炸", "market_title": "", "reason": "LLM 判定不下注：此爆炸事件與候選市場中的伊朗核協議或鈾濃縮問題無直接關聯。話題熱度雖高，但缺乏足夠資訊判斷與市場預期的關聯性。"}
+{"strategy": "trend", "trend_id": "iranwarliveusisraellaunchfreshairstrikesasblastsrockiran", "trend_title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran", "market_title": "", "reason": "LLM 判定不下注：此熱門話題關於伊朗與美國、以色列之間的軍事衝突，與候選市場中提出的美國政治選舉及以色列與哈馬斯停火協議無關。"}
+{"strategy": "trend", "trend_id": "沙特王储紧急劝阻特朗普动武海湾国家担忧沦为伊朗报复目标", "trend_title": "沙特王储紧急劝阻特朗普动武，海湾国家担忧沦为伊朗报复目标", "market_title": "", "reason": "LLM 判定不下注：該熱門話題主要討論沙特王儲勸阻特朗普動武以及海灣國家對伊朗報復的擔憂，這與特朗普是否被彈劾或罷免的市場主題沒有直接關聯。"}
+{"strategy": "trend", "trend_id": "媒体以色列计划在与美国的联合行动中刺杀伊朗领导层成员", "trend_title": "媒体：以色列计划在与美国的联合行动中刺杀伊朗领导层成员", "market_title": "", "reason": "LLM 判定不下注：此話題關於以色列與伊朗的潛在衝突，與候選市場中美國期中選舉及以哈停火協議的關聯性極低，市場定價與話題無關。"}
+{"strategy": "trend", "trend_id": "杰弗里斯呼吁安全确认前暂停先进人工智能模型开发", "trend_title": "杰弗里斯呼吁安全确认前暂停先进人工智能模型开发", "market_title": "", "reason": "LLM 判定不下注：熱門話題討論的是杰弗里斯呼籲暫停先進AI模型開發以確保安全。所有候選市場都是針對特定AI公司『違約風險』（default"}
