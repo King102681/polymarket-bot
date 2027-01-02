@@ -9293,3 +9293,9 @@
 {"strategy": "trend", "trend_id": "usembassiesinsaudiarabiaqatariraqtargetediniranianattacks", "trend_title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks", "market_title": "US-Iran Nuclear Deal by December 31, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
 {"strategy": "trend", "trend_id": "克宫普京责成俄政府于6月1日前批准加快数据中心建设的计划", "trend_title": "克宫：普京责成俄政府于6月1日前批准加快数据中心建设的计划", "market_title": "", "reason": "LLM 判定不下注：該話題是關於俄羅斯政府加快數據中心建設的計劃，與俄烏外交會議的市場主題完全無關。"}
 {"strategy": "trend", "trend_id": "特朗普宣布美军打击古巴无人机导弹项目", "trend_title": "特朗普宣布美军打击古巴无人机导弹项目", "market_title": "", "reason": "LLM 判定不下注：此話題涉及特朗普政府的軍事行動，與候選市場中關於特朗普被彈劾和罷免的預測無直接關聯。"}
+{"strategy": "trend", "trend_id": "伊朗最高领袖社媒账号发布最新动态", "trend_title": "伊朗最高领袖社媒账号发布最新动态", "market_title": "", "reason": "LLM 判定不下注：伊朗最高领袖社媒账号发布最新动态本身是一个非常笼统的消息，并未提供任何具体信息来判断其对美伊核协议的进展方向。没有足够的"}
+{"strategy": "trend", "trend_id": "专家美国再度袭击伊朗与美军工复合体意图在实战中测试新型武器有关", "trend_title": "专家：美国再度袭击伊朗与美军工复合体意图在实战中测试新型武器有关", "market_title": "", "reason": "LLM 判定不下注：話題提及美伊衝突，但所有候選市場都與核協議、伊朗重建基金等特定協議內容有關，缺乏直接對應。話題內容（測試新武器）並未直接"}
+{"strategy": "trend", "trend_id": "美国袭击伊朗会如何影响全球经济", "trend_title": "美国袭击伊朗会如何影响全球经济", "market_title": "", "reason": "LLM 判定不下注：熱門話題討論的是美國襲擊伊朗對全球經濟的影響，而候選市場主要關注美伊核協議的達成時間和伊朗鈾稀釋等具體條款。襲擊事件與核"}
+{"strategy": "trend", "trend_id": "nocessationoffireiranssupremeleaderorderstroops", "trend_title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops", "market_title": "US-Iran Nuclear Deal by June 30, 2027?", "reason": "進場價 0.995 不在 [0.1, 0.9]"}
+{"strategy": "trend", "trend_id": "穆杰塔巴生死不明学者伊朗政权难靠斩首瓦解", "trend_title": "穆杰塔巴生死不明 学者：伊朗政权难靠“斩首”瓦解", "market_title": "", "reason": "LLM 判定不下注：該話題討論的是伊朗政權是否會因領導人“被斬首”而瓦解，並未直接提及伊朗核協議的進展或相關條款，因此與所有候選市場的關聯性"}
+{"strategy": "trend", "trend_id": "俄外交部俄外长呼吁通过外交途径调解伊朗局势", "trend_title": "俄外交部：俄外长呼吁通过外交途径调解伊朗局势", "market_title": "", "reason": "LLM 判定不下注：該話題是俄羅斯呼籲以外交途徑調解伊朗局勢，這與候選市場中關於美伊核協議的具體條款或時間表關係不大，因此選擇了-1。目前沒"}
